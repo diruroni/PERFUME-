@@ -1,0 +1,199 @@
+@media(max-width:1400px) {}
+
+@media(max-width:1200px) {
+    .inner {
+        padding: 0 18px;
+    }
+
+    .collection-one,
+    .collection-two {
+        padding: 0 18px;
+        gap: 10px;
+    }
+}
+
+@media(max-width:992px) {
+    .list {
+        gap: 80px;
+    }
+
+    .collection-one,
+    .collection-two {
+        flex-direction: column;
+        text-align: center;
+        width: auto;
+        gap: 30px;
+        margin: 0 230px 100px;
+    }
+
+    .about-us {
+        width: 700px;
+    }
+
+    h1 {
+        font-size: 87px;
+    }
+
+    h2 {
+        padding: 65px 0 25px 0;
+    }
+
+    .description {
+        max-width: none;
+    }
+
+    .collection-img {
+        order: -1;
+    }
+
+    .about-collection {
+        gap: 20px;
+    }
+}
+
+@media(max-width:768px) {
+    .about-us {
+        width: 400px;
+    }
+
+    .list {
+        gap: 30px;
+    }
+
+    .link {
+        font-size: 17px;
+    }
+
+    .logo img {
+        width: 80px;
+    }
+
+    .img-svg img {
+        width: 17px;
+    }
+
+    .img-svg {
+        gap: 32px;
+    }
+
+    h1 {
+        font-size: 74px;
+    }
+
+    .btn {
+        padding: 0px 30px;
+        font-size: 18px;
+    }
+
+    .header-info {
+        gap: 55px;
+        height: 570px;
+    }
+
+    .collection-one,
+    .collection-two {
+        padding: 0 12px;
+    }
+
+    .collection-one img,
+    .collection-two img {
+        width: 450px;
+    }
+
+    h2 {
+        font-size: 36px;
+        padding: 40px 0 20px 0;
+    }
+
+    .info {
+        font-size: 17px;
+        line-height: 140%;
+    }
+
+    h3 {
+        font-size: 28px;
+    }
+
+    .about-collection {
+        font-size: 18px;
+    }
+
+    .collection-btn {
+        font-size: 15px;
+        max-width: 125px;
+        padding: 0 20px;
+    }
+
+    .footer {
+        height: 184px;
+    }
+}
+
+@media(max-width:576px) {
+
+    .collection-one img,
+    .collection-two img {
+        width: 300px;
+    }
+
+    .collection-one,
+    .collection-two {
+        margin-bottom: 50px;
+    }
+
+    .about-us {
+        width: 300px;
+    }
+
+    .inner {
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
+    .logo {
+        line-height: 0px;
+    }
+
+    .link {
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 50px;
+    }
+
+    .header-info {
+        gap: 35px;
+        height: 460px;
+    }
+
+    .btn {
+        padding: 0px 20px;
+        font-size: 14px;
+    }
+
+    h2 {
+        font-size: 28px;
+        padding: 30px 0 10px 0;
+    }
+
+    .info {
+        font-size: 14px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    .about-collection {
+        font-size: 14px;
+    }
+
+    .collection-btn {
+        font-size: 14px;
+        max-width: 100px;
+        padding: 0 10px;
+    }
+}
+
+@media(max-width:390px) {}
